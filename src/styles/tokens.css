@@ -1,0 +1,24 @@
+:root {
+  /* Palette */
+  --color-bg: #f6f5ef;
+  --color-text: #232822;
+  --color-text-secondary: #4c5448;
+  --color-accent: #405932;
+  --color-dark: #242e25;
+  --color-card: #e8eadf;
+  --color-border: #cccec2;
+  --color-border-subtle: #d7ddcf;
+  --color-on-dark: #f6f5ef;
+  --color-on-dark-muted: #bfc6ba;
+  --color-on-dark-border: #4b5548;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1120px;
+  --gutter-desktop: 48px;
+  --gutter-mobile: 24px;
+}
